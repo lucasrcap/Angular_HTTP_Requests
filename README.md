@@ -1,0 +1,1 @@
+Projeto em Angular que mostra uma aplicação utilizada como exemplo para aprofundar o conhecimento a respeito de HTTP Requests e Responses. Projeto criado como base a partir do curso de Angular da [Udemy](https://www.udemy.com/course/the-complete-guide-to-angular-2/)
